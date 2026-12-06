@@ -1,12 +1,25 @@
-<<<<<<< HEAD
-# Tauri + Vanilla
+## Silver Frontier
 
-This template should help get you started developing with Tauri in vanilla HTML, CSS and Javascript.
+Silver Frontier is an independent, lightweight desktop browser built with Rust and Tauri.
 
-## Recommended IDE Setup
+# Planned Features — v1.0
 
-- [VS Code](https://code.visualstudio.com/) + [Tauri](https://marketplace.visualstudio.com/items?itemName=tauri-apps.tauri-vscode) + [rust-analyzer](https://marketplace.visualstudio.com/items?itemName=rust-lang.rust-analyzer)
-=======
-# Silver-Frontier
-Frontier is a lightweight browser powered by Tauri. Tauri works on Rust and using WebView2 with Chromium on Windows system, WebKitGTK with Webkit on Linux and WKWebView with Webkit on macOS.
->>>>>>> cd3328349727aa5ae7a3e9c314a23a29315e68c2
+- Three themes: Graphite, Black and White, with adaptive cyan accents.
+- WebView: Integrated web browsing experience.
+- Sidebar: Tab management and navigation.
+- Navigation Bar: A dedicated browsing and search interface.
+- FRONTIERMINAL: A built-in command terminal that processes custom commands prefixed with "fr:/", allowing users to configure and control their Frontier experience.
+
+# Technology Stack
+
+- Rust
+- Tauri
+- HTML
+- CSS
+- JavaScript
+
+# Vision
+
+Silver Frontier aims to provide a lightweight, customizable browsing experience with its own identity and command-driven interface.
+
+More information and development updates coming soon.
